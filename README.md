@@ -22,3 +22,5 @@ Analyze a finance dataset to understand revenue, expenses, and profit trends usi
 
 ## Conclusion
 This project demonstrates how data science techniques can be applied to real-world financial data to generate meaningful insights and visualizations.
+## Output Chart
+![Finance Analysis Chart](finance_chart.png)
